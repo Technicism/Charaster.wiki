@@ -6,3 +6,5 @@ Welcome to the Charaster wiki!
 * Undo and redo feature.
 * Support web browsers other than the latest version of Google Chrome.
 * 256 colours.
+* Zooming in and out.
+* Keyboard shortcuts.
