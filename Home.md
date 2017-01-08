@@ -6,6 +6,7 @@ Welcome to the Charaster wiki!
 * Pan around raster using scrollbars, middle click and arrows keys (when appropriate).
 * Raw text copy and paste.
 * Visual grid.
+* Switch between themes.
 
 # Future Features
 * Export to plain text and shell script.
@@ -14,7 +15,10 @@ Welcome to the Charaster wiki!
 * Support web browsers other than the latest version of Google Chrome.
 * 256 colours.
 * Keyboard shortcuts.
-* Draw with character, foreground colour and/or background colour independently of each other.
-* Switch between themes.
+* Underline.
+* Draw with character, foreground, background, bold, italic and underline independently of each other.
 * Cell copy and paste.
 * Resize raster.
+
+# Research Features
+* Drawing mode that translates mouse movements into individual cell characters using computer vision techniques.
