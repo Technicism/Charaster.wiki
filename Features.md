@@ -1,5 +1,5 @@
 # Current
-These features currently have been addressed (but they may need improvements due to bugs, etc.):
+These features currently have been implemented (but may need improvements due to bugs, etc.):
 * Character, foreground colour, background colour, bold and italic cell properties.
 * Pencil, text, eraser, line, rectangle, flood fill and select tools.
 * Apply character, foreground colour and background colour cell properties independently of each other.
@@ -7,6 +7,7 @@ These features currently have been addressed (but they may need improvements due
 * Import whole plain text files to be rendered as raw text.
 * Zoom in, out and reset the raster level.
 * Pan around raster using scrollbars, middle click and arrows keys.
+* Follow the cursor.
 * Raw text copy and paste.
 * Cell copy and paste.
 * Visual grid that can be toggled on and off.
@@ -22,7 +23,6 @@ These features should be straightforward to implement:
 * 256 colours.
 * Underline and strike-through cell property.
 * Export with option to remove unneeded empty cells (i.e. an extension of auto-cropping). 
-* Follow the cursor in text mode.
 * Apply other cell properties independently of each other.
 
 # Research
