@@ -1,15 +1,13 @@
 # Current
 These features currently have been implemented (but may need improvements due to bugs, etc.):
 * Character, foreground colour, background colour, bold and italic cell properties.
-* Pencil, text, eraser, line, rectangle, flood fill and select tools.
+* Pencil, text, eraser, line, rectangle, flood fill, picker and select tools.
 * Apply character, foreground colour and background colour cell properties independently of each other.
-* Export as plain text, shell script and image.
-* Import whole plain text files to be rendered as raw text.
+* Export as plain text, JSON, shell script and image.
+* Import as plain text and JSON.
 * Zoom in, out and reset the raster level.
-* Pan around raster using scrollbars, middle click and arrows keys.
-* Follow the cursor.
-* Raw text copy and paste.
-* Cell copy and paste.
+* Pan around raster using scrollbars, middle click, arrows keys and automatically follow the cursor when moved.
+* Raw text and cell copy and paste.
 * Visual grid that can be toggled on and off.
 * Switch between themes.
 * Undo and redo.
@@ -18,7 +16,6 @@ These features currently have been implemented (but may need improvements due to
 
 # Future
 These features should be straightforward to implement:
-* Save and open a JSON file that stores all the information about the raster that cannot be exported.
 * Support web browsers other than the latest version of Google Chrome.
 * 256 colours.
 * Underline and strike-through cell property.
