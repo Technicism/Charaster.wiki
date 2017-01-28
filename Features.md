@@ -7,7 +7,7 @@ These features currently have been implemented (but may need improvements due to
 * Import as plain text and JSON.
 * Zoom in, out and reset the raster level.
 * Pan around raster using scrollbars, middle click, arrows keys and automatically follow the cursor when moved.
-* Raw text and cell copy and paste.
+* Raw text and cell copy, cut and paste.
 * Visual grid that can be toggled on and off.
 * Switch between themes.
 * Undo and redo.
@@ -16,7 +16,6 @@ These features currently have been implemented (but may need improvements due to
 
 # Future
 These features should be straightforward to implement:
-* Support web browsers other than the latest version of Google Chrome.
 * 256 colours.
 * Underline and strike-through cell property.
 * Export with option to remove unneeded empty cells (i.e. an extension of auto-cropping). 
@@ -24,6 +23,7 @@ These features should be straightforward to implement:
 
 # Research
 These features are expected to be harder to implement and would therefore require research into doing so:
+* Support web browsers other than the latest version of Google Chrome, such as Firefox and Edge.
 * Drawing mode that translates mouse movements into individual cell characters to achieve "smarter" drawing. Could use angles between points and/or OCR.
 * Import shell script, some features may be able to be read easily such as colours but it could be hard to interpret other syntax that is not as relevant.
 * Allow changing the font to other monospace fonts on the client, JavaScript does not seem to have permissions to know the fonts supported though.
