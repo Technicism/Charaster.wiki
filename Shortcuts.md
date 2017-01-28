@@ -1,6 +1,7 @@
 | Description | Shortcut |
 | --- | --- |
 | Copy | Ctrl+C |
+| Cut | Ctrl+X |
 | Paste plain text | Ctrl+V |
 | Paste cells | Ctrl+Shift+V | 
 | Undo | Ctrl+Z |
