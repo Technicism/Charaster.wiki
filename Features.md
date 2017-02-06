@@ -1,6 +1,6 @@
 # Current
-These features currently have been implemented (but may need improvements due to bugs, etc.):
-* Character, foreground colour, background colour, bold and italic cell properties.
+These features currently have been implemented but may need improvements due to bugs, oversights, etc. as they have not been accurately tested yet:
+* Character, foreground colour, background colour, bold, italic and underline cell properties.
 * Pencil, text, eraser, line, rectangle, flood fill, picker and select tools.
 * Apply character, foreground colour and background colour cell properties independently of each other.
 * Export as plain text, JSON, shell script and image.
@@ -17,7 +17,7 @@ These features currently have been implemented (but may need improvements due to
 # Future
 These features should be straightforward to implement:
 * 256 colours.
-* Underline and strike-through cell property.
+* Strike-through cell property.
 * Export with option to remove unneeded empty cells (i.e. an extension of auto-cropping). 
 * Apply other cell properties independently of each other.
 
